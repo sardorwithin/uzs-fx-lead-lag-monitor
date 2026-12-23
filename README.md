@@ -1,10 +1,10 @@
 # UZS FX & Commodities Lead-Lag Monitor
 
-This project checks whether global gold prices, the US dollar index (DXY), and oil move *before* the Uzbekistani som (UZS) does. It pulls fresh data every day, runs the statistical tests, flags high-volatility regimes with a 2-state Hidden Markov Model, and updates a live static dashboard on GitHub Pages.
+This project checks whether global gold prices, the US dollar index (DXY), and oil move *before* the Uzbek som (UZS) does. It pulls fresh data every day, runs the statistical tests, flags high-volatility regimes with a 2-state Hidden Markov Model, and updates a live static dashboard on GitHub Pages.
 
-## Why This Matters (The CBU Gold Loop)
+## The process 
 
-Uzbekistan is a major gold producer, and the Central Bank of Uzbekistan (CBU) operates under what it calls the **Principle of Neutrality**:
+Uzbekistan is a major gold producer, and the Central Bank of Uzbekistan works under what it calls the **Principle of Neutrality**:
 
 1. The CBU buys newly mined gold from domestic producers (like Navoi and Almalyk) and pays them in newly printed UZS.
 2. To keep that extra cash from causing inflation, the CBU sells about the same dollar value of USD into the local FX market.
