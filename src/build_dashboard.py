@@ -421,12 +421,18 @@ def _build_overlay_120d_figure(aligned_df: pd.DataFrame, results: dict[str, Any]
     """Trailing 120d normalized (Base=100) USD/UZS vs. Gold with HMM High-Vol bands."""
     tail = aligned_df.tail(120).copy().reset_index(drop=True)
     tail["date"] = tail["date"].astype(str)
-    uzs_norm = 100.0 * tail["usd_uzs"].astype(float) / float(tail["usd_uzs"].iloc[0])
-    gold_norm = 100.0 * tail["gold"].astype(float) / float(tail["gold"].iloc[0])
+    uzs_norm = [
+        round(float(v), 4)
+        for v in (100.0 * tail["usd_uzs"].astype(float) / float(tail["usd_uzs"].iloc[0])).tolist()
+    ]
+    gold_norm = [
+        round(float(v), 4)
+        for v in (100.0 * tail["gold"].astype(float) / float(tail["gold"].iloc[0])).tolist()
+    ]
 
     tl = results["hmm"]["timeline"]
     state_map = dict(zip(tl["dates"], tl["states"]))
-    dates = tail["date"].tolist()
+    dates = [str(d) for d in tail["date"].tolist()]
     states = [state_map.get(d, 0) for d in dates]
 
     fig = go.Figure()
@@ -447,15 +453,7 @@ def _build_overlay_120d_figure(aligned_df: pd.DataFrame, results: dict[str, Any]
 
     fig.add_hline(y=100.0, line_color=ZERO_LINE, line_width=1, line_dash="dot")
 
-    fig.add_trace(
-        go.Scatter(
-            x=[None],
-            y=[None],
-            mode="markers",
-            marker=dict(size=8, symbol="square", color="rgba(255, 153, 0, 0.35)"),
-            name="HMM High-Vol",
-        )
-    )
+    # Add real data traces first so Plotly infers date x-axis cleanly (no bdata, no null-x Trace 0)
     fig.add_trace(
         go.Scatter(
             x=dates,
@@ -476,6 +474,17 @@ def _build_overlay_120d_figure(aligned_df: pd.DataFrame, results: dict[str, Any]
             hovertemplate="%{x} | Gold: %{y:.2f}<extra></extra>",
         )
     )
+    if dates:
+        fig.add_trace(
+            go.Scatter(
+                x=[dates[0]],
+                y=[None],
+                mode="markers",
+                marker=dict(size=8, symbol="square", color="rgba(255, 153, 0, 0.35)"),
+                name="HMM High-Vol",
+                hoverinfo="skip",
+            )
+        )
 
     fig.update_layout(
         paper_bgcolor="rgba(0,0,0,0)",
@@ -483,7 +492,7 @@ def _build_overlay_120d_figure(aligned_df: pd.DataFrame, results: dict[str, Any]
         font=dict(family=MONO_FONT, color=TEXT_MUTED, size=10),
         margin=dict(l=44, r=12, t=30, b=28),
         height=262,
-        xaxis=dict(gridcolor=GRID_COLOR, linecolor=BORDER, tickfont=dict(size=9.5)),
+        xaxis=dict(type="date", gridcolor=GRID_COLOR, linecolor=BORDER, tickfont=dict(size=9.5)),
         yaxis=dict(
             title=dict(text="Index (100)", font=dict(family=SANS_FONT, size=10, color=TEXT_MUTED)),
             gridcolor=GRID_COLOR,
@@ -513,7 +522,11 @@ def _build_overlay_120d_figure(aligned_df: pd.DataFrame, results: dict[str, Any]
 def _build_rolling_figure(results: dict[str, Any]) -> go.Figure:
     rolling = results["rolling"]
     split_date = results["split_metadata"]["split_date"]
-    dates = rolling["dates"]
+    dates = [str(d) for d in rolling["dates"]]
+    gold_beta = [float(v) if v is not None else None for v in rolling["gold_beta"]]
+    dxy_beta = [float(v) if v is not None else None for v in rolling["dxy_beta"]]
+    gold_corr = [float(v) if v is not None else None for v in rolling["gold_corr"]]
+    dxy_corr = [float(v) if v is not None else None for v in rolling["dxy_corr"]]
     win = rolling["window"]
 
     fig = make_subplots(
@@ -530,7 +543,7 @@ def _build_rolling_figure(results: dict[str, Any]) -> go.Figure:
     fig.add_trace(
         go.Scatter(
             x=dates,
-            y=rolling["gold_beta"],
+            y=gold_beta,
             name="Gold",
             line=dict(color=AMBER, width=1.6),
             hovertemplate="%{x} | Gold β=%{y:+.4f}<extra></extra>",
@@ -541,7 +554,7 @@ def _build_rolling_figure(results: dict[str, Any]) -> go.Figure:
     fig.add_trace(
         go.Scatter(
             x=dates,
-            y=rolling["dxy_beta"],
+            y=dxy_beta,
             name="DXY",
             line=dict(color=CYAN, width=1.6),
             hovertemplate="%{x} | DXY β=%{y:+.4f}<extra></extra>",
@@ -552,7 +565,7 @@ def _build_rolling_figure(results: dict[str, Any]) -> go.Figure:
     fig.add_trace(
         go.Scatter(
             x=dates,
-            y=rolling["gold_corr"],
+            y=gold_corr,
             name="Gold r",
             showlegend=False,
             line=dict(color=AMBER, width=1.5, dash="dot"),
@@ -564,7 +577,7 @@ def _build_rolling_figure(results: dict[str, Any]) -> go.Figure:
     fig.add_trace(
         go.Scatter(
             x=dates,
-            y=rolling["dxy_corr"],
+            y=dxy_corr,
             name="DXY r",
             showlegend=False,
             line=dict(color=CYAN, width=1.5, dash="dot"),
@@ -620,7 +633,7 @@ def _build_rolling_figure(results: dict[str, Any]) -> go.Figure:
             font=dict(family=MONO_FONT, size=10, color=TEXT_PRIMARY),
         ),
     )
-    fig.update_xaxes(gridcolor=GRID_COLOR, linecolor=BORDER)
+    fig.update_xaxes(type="date", gridcolor=GRID_COLOR, linecolor=BORDER)
     fig.update_yaxes(gridcolor=GRID_COLOR, linecolor=BORDER, zeroline=False)
     return fig
 
@@ -628,11 +641,16 @@ def _build_rolling_figure(results: dict[str, Any]) -> go.Figure:
 def _build_hmm_figure(aligned_df: pd.DataFrame, results: dict[str, Any]) -> go.Figure:
     tl = results["hmm"]["timeline"]
     split_date = results["split_metadata"]["split_date"]
-    spot_map = dict(zip(aligned_df["date"].astype(str), aligned_df["usd_uzs"].astype(float)))
-    dates = tl["dates"]
-    states = tl["states"]
-    probs = tl["prob_high_vol"]
-    spots = [spot_map.get(d) for d in dates]
+    spot_map = dict(
+        zip(
+            [str(d) for d in aligned_df["date"].astype(str).tolist()],
+            [float(v) for v in aligned_df["usd_uzs"].astype(float).tolist()],
+        )
+    )
+    dates = [str(d) for d in tl["dates"]]
+    states = [int(s) for s in tl["states"]]
+    probs = [float(p) if p is not None else None for p in tl["prob_high_vol"]]
+    spots = [float(spot_map[d]) if d in spot_map else None for d in dates]
     prob_texts = [_fmt_prob_pct(p) for p in probs]
 
     fig = make_subplots(specs=[[{"secondary_y": True}]])
@@ -652,16 +670,7 @@ def _build_hmm_figure(aligned_df: pd.DataFrame, results: dict[str, Any]) -> go.F
                     )
                 seg_start = i
 
-    fig.add_trace(
-        go.Scatter(
-            x=[None],
-            y=[None],
-            mode="markers",
-            marker=dict(size=8, symbol="square", color="rgba(255, 153, 0, 0.35)"),
-            name="Shock-Absorbing (High-Vol)",
-        ),
-        secondary_y=False,
-    )
+    # Add real data traces first so Plotly infers date x-axis cleanly (no null-x Trace 0)
     fig.add_trace(
         go.Scatter(
             x=dates,
@@ -685,6 +694,18 @@ def _build_hmm_figure(aligned_df: pd.DataFrame, results: dict[str, Any]) -> go.F
         ),
         secondary_y=True,
     )
+    if dates:
+        fig.add_trace(
+            go.Scatter(
+                x=[dates[0]],
+                y=[None],
+                mode="markers",
+                marker=dict(size=8, symbol="square", color="rgba(255, 153, 0, 0.35)"),
+                name="Shock-Absorbing (High-Vol)",
+                hoverinfo="skip",
+            ),
+            secondary_y=False,
+        )
     fig.add_vline(
         x=split_date,
         line_dash="dash",
@@ -725,7 +746,7 @@ def _build_hmm_figure(aligned_df: pd.DataFrame, results: dict[str, Any]) -> go.F
             font=dict(family=MONO_FONT, size=10, color=TEXT_PRIMARY),
         ),
     )
-    fig.update_xaxes(gridcolor=GRID_COLOR, linecolor=BORDER)
+    fig.update_xaxes(type="date", gridcolor=GRID_COLOR, linecolor=BORDER)
     fig.update_yaxes(gridcolor=GRID_COLOR, linecolor=BORDER, secondary_y=False)
     fig.update_yaxes(
         range=[0, 1.05],

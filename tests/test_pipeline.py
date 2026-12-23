@@ -267,6 +267,11 @@ def test_institutional_dashboard_and_workflow_artifacts() -> None:
     assert "HMM S1 Shock-Abs" in html_text
     assert "OOS SPLIT" in html_text
 
+    # No Plotly binary bdata encoding or null-x dummy Trace 0 breaking date axes
+    assert '"bdata"' not in html_text
+    assert '"x":[null]' not in html_text
+    assert '"type":"date"' in html_text
+
     # Charts & Summary Diagnostics table columns
     for cid in ('id="chart-ccf"', 'id="chart-overlay-120d"', 'id="chart-rolling"', 'id="chart-hmm"'):
         assert cid in html_text
