@@ -125,13 +125,13 @@
     },
     "gold": {
       "level": {
-        "statistic": -1.9108,
-        "p_value": 0.32701,
+        "statistic": -1.9122,
+        "p_value": 0.326356,
         "n_obs": 492,
         "stationary_5pct": false
       },
       "log_return": {
-        "statistic": -17.6524,
+        "statistic": -17.6531,
         "p_value": 0.0,
         "n_obs": 497,
         "stationary_5pct": true
@@ -153,13 +153,13 @@
     },
     "brent": {
       "level": {
-        "statistic": -1.6619,
-        "p_value": 0.450824,
+        "statistic": -1.7008,
+        "p_value": 0.430715,
         "n_obs": 487,
         "stationary_5pct": false
       },
       "log_return": {
-        "statistic": -6.56,
+        "statistic": -6.5351,
         "p_value": 0.0,
         "n_obs": 487,
         "stationary_5pct": true
@@ -377,8 +377,8 @@
           20
         ],
         "correlations": [
-          -0.040109,
-          0.224464,
+          -0.039496,
+          0.225396,
           0.016308,
           -0.061492,
           -0.094549,
@@ -425,8 +425,8 @@
         ],
         "conf_band_95": 0.160033,
         "raw_p_values": [
-          0.626033,
-          0.005922,
+          0.631321,
+          0.005713,
           0.844046,
           0.459367,
           0.256304,
@@ -448,8 +448,8 @@
           0.404998
         ],
         "fdr_p_values": [
-          0.876446,
-          0.124362,
+          0.883849,
+          0.119973,
           0.887139,
           0.763494,
           0.672798,
@@ -470,18 +470,18 @@
           0.763494,
           0.763494
         ],
-        "joint_q_stat": 29.5871,
+        "joint_q_stat": 29.6513,
         "joint_q_df": 20,
-        "joint_q_p_value": 0.076825,
+        "joint_q_p_value": 0.075704,
         "peak_lag": 1,
-        "peak_corr": 0.224464,
-        "peak_raw_p": 0.005922,
-        "peak_fdr_p": 0.124362,
+        "peak_corr": 0.225396,
+        "peak_raw_p": 0.005713,
+        "peak_fdr_p": 0.119973,
         "peak_fdr_sig": false,
         "max_pos_lag": 1,
-        "max_pos_corr": 0.224464,
-        "max_pos_raw_p": 0.005922,
-        "max_pos_fdr_p": 0.124362,
+        "max_pos_corr": 0.225396,
+        "max_pos_raw_p": 0.005713,
+        "max_pos_fdr_p": 0.119973,
         "max_pos_fdr_sig": false,
         "max_neg_lag": 11,
         "max_neg_corr": -0.154326,
@@ -489,13 +489,13 @@
         "max_neg_fdr_p": 0.637123,
         "max_neg_fdr_sig": false,
         "min_fdr_lag": 1,
-        "min_fdr_p_value": 0.124362,
+        "min_fdr_p_value": 0.119973,
         "bartlett_breaches": [
           {
             "lag": 1,
-            "corr": 0.224464,
-            "raw_p": 0.005922,
-            "fdr_p": 0.124362,
+            "corr": 0.225396,
+            "raw_p": 0.005713,
+            "fdr_p": 0.119973,
             "fdr_sig": false
           }
         ],
@@ -503,9 +503,9 @@
         "status": "Noisy / Insignificant",
         "nonsync_close_warning": {
           "detected": true,
-          "k0_corr": -0.040109,
-          "k1_corr": 0.224464,
-          "message": "k=1 (+0.224) breaches 95% band while k=0 (-0.040) is muted \u2014 likely non-synchronous close cutoff (COMEX GC=F vs. FX fixing timestamp)."
+          "k0_corr": -0.039496,
+          "k1_corr": 0.225396,
+          "message": "k=1 (+0.225) breaches 95% band while k=0 (-0.039) is muted \u2014 likely non-synchronous close cutoff (COMEX GC=F vs. FX fixing timestamp)."
         }
       }
     },
@@ -707,8 +707,8 @@
           20
         ],
         "correlations": [
-          -0.089039,
-          -0.39387,
+          -0.089068,
+          -0.394247,
           0.082884,
           -0.080462,
           -0.029845,
@@ -755,7 +755,7 @@
         ],
         "conf_band_95": 0.160033,
         "raw_p_values": [
-          0.278572,
+          0.278416,
           1e-06,
           0.316584,
           0.332651,
@@ -800,11 +800,11 @@
           0.875512,
           0.845776
         ],
-        "joint_q_stat": 44.3724,
+        "joint_q_stat": 44.4179,
         "joint_q_df": 20,
-        "joint_q_p_value": 0.001341,
+        "joint_q_p_value": 0.001323,
         "peak_lag": 1,
-        "peak_corr": -0.39387,
+        "peak_corr": -0.394247,
         "peak_raw_p": 1e-06,
         "peak_fdr_p": 2.1e-05,
         "peak_fdr_sig": true,
@@ -814,7 +814,7 @@
         "max_pos_fdr_p": 0.582139,
         "max_pos_fdr_sig": false,
         "max_neg_lag": 1,
-        "max_neg_corr": -0.39387,
+        "max_neg_corr": -0.394247,
         "max_neg_raw_p": 1e-06,
         "max_neg_fdr_p": 2.1e-05,
         "max_neg_fdr_sig": true,
@@ -823,7 +823,7 @@
         "bartlett_breaches": [
           {
             "lag": 1,
-            "corr": -0.39387,
+            "corr": -0.394247,
             "raw_p": 1e-06,
             "fdr_p": 2.1e-05,
             "fdr_sig": true
@@ -835,8 +835,8 @@
         "status": "Confirmed (FDR < 5%)",
         "nonsync_close_warning": {
           "detected": true,
-          "k0_corr": -0.089039,
-          "k1_corr": -0.39387,
+          "k0_corr": -0.089068,
+          "k1_corr": -0.394247,
           "message": "k=1 (-0.394) breaches 95% band while k=0 (-0.089) is muted \u2014 likely non-synchronous close cutoff (COMEX GC=F vs. FX fixing timestamp)."
         }
       }
@@ -1328,8 +1328,8 @@
           20
         ],
         "correlations": [
-          -0.012665,
-          -0.098981,
+          -0.021201,
+          -0.110569,
           -0.0092,
           6.7e-05,
           0.037957,
@@ -1376,8 +1376,8 @@
         ],
         "conf_band_95": 0.160033,
         "raw_p_values": [
-          0.877748,
-          0.229754,
+          0.796782,
+          0.179461,
           0.911633,
           0.99936,
           0.64921,
@@ -1399,8 +1399,8 @@
           0.339075
         ],
         "fdr_p_values": [
-          0.957215,
-          0.568717,
+          0.891344,
+          0.471085,
           0.957215,
           0.99936,
           0.860854,
@@ -1417,13 +1417,13 @@
           0.860854,
           0.864225,
           0.283773,
-          0.940863,
+          0.891344,
           0.860854,
           0.712058
         ],
-        "joint_q_stat": 35.5847,
+        "joint_q_stat": 35.9563,
         "joint_q_df": 20,
-        "joint_q_p_value": 0.017202,
+        "joint_q_p_value": 0.015564,
         "peak_lag": 11,
         "peak_corr": 0.176585,
         "peak_raw_p": 0.037573,
@@ -1468,8 +1468,8 @@
         "status": "Jointly Sig. (Q p < 5%)",
         "nonsync_close_warning": {
           "detected": false,
-          "k0_corr": -0.012665,
-          "k1_corr": -0.098981,
+          "k0_corr": -0.021201,
+          "k1_corr": -0.110569,
           "message": ""
         }
       }
@@ -1659,8 +1659,8 @@
             20
           ],
           "correlations": [
-            -0.040109,
-            0.224464,
+            -0.039496,
+            0.225396,
             0.016308,
             -0.061492,
             -0.094549,
@@ -1707,8 +1707,8 @@
           ],
           "conf_band_95": 0.160033,
           "raw_p_values": [
-            0.626033,
-            0.005922,
+            0.631321,
+            0.005713,
             0.844046,
             0.459367,
             0.256304,
@@ -1730,8 +1730,8 @@
             0.404998
           ],
           "fdr_p_values": [
-            0.876446,
-            0.124362,
+            0.883849,
+            0.119973,
             0.887139,
             0.763494,
             0.672798,
@@ -1752,18 +1752,18 @@
             0.763494,
             0.763494
           ],
-          "joint_q_stat": 29.5871,
+          "joint_q_stat": 29.6513,
           "joint_q_df": 20,
-          "joint_q_p_value": 0.076825,
+          "joint_q_p_value": 0.075704,
           "peak_lag": 1,
-          "peak_corr": 0.224464,
-          "peak_raw_p": 0.005922,
-          "peak_fdr_p": 0.124362,
+          "peak_corr": 0.225396,
+          "peak_raw_p": 0.005713,
+          "peak_fdr_p": 0.119973,
           "peak_fdr_sig": false,
           "max_pos_lag": 1,
-          "max_pos_corr": 0.224464,
-          "max_pos_raw_p": 0.005922,
-          "max_pos_fdr_p": 0.124362,
+          "max_pos_corr": 0.225396,
+          "max_pos_raw_p": 0.005713,
+          "max_pos_fdr_p": 0.119973,
           "max_pos_fdr_sig": false,
           "max_neg_lag": 11,
           "max_neg_corr": -0.154326,
@@ -1771,13 +1771,13 @@
           "max_neg_fdr_p": 0.637123,
           "max_neg_fdr_sig": false,
           "min_fdr_lag": 1,
-          "min_fdr_p_value": 0.124362,
+          "min_fdr_p_value": 0.119973,
           "bartlett_breaches": [
             {
               "lag": 1,
-              "corr": 0.224464,
-              "raw_p": 0.005922,
-              "fdr_p": 0.124362,
+              "corr": 0.225396,
+              "raw_p": 0.005713,
+              "fdr_p": 0.119973,
               "fdr_sig": false
             }
           ],
@@ -1785,9 +1785,9 @@
           "status": "Noisy / Insignificant",
           "nonsync_close_warning": {
             "detected": true,
-            "k0_corr": -0.040109,
-            "k1_corr": 0.224464,
-            "message": "k=1 (+0.224) breaches 95% band while k=0 (-0.040) is muted \u2014 likely non-synchronous close cutoff (COMEX GC=F vs. FX fixing timestamp)."
+            "k0_corr": -0.039496,
+            "k1_corr": 0.225396,
+            "message": "k=1 (+0.225) breaches 95% band while k=0 (-0.039) is muted \u2014 likely non-synchronous close cutoff (COMEX GC=F vs. FX fixing timestamp)."
           }
         }
       },
@@ -1989,8 +1989,8 @@
             20
           ],
           "correlations": [
-            -0.089039,
-            -0.39387,
+            -0.089068,
+            -0.394247,
             0.082884,
             -0.080462,
             -0.029845,
@@ -2037,7 +2037,7 @@
           ],
           "conf_band_95": 0.160033,
           "raw_p_values": [
-            0.278572,
+            0.278416,
             1e-06,
             0.316584,
             0.332651,
@@ -2082,11 +2082,11 @@
             0.875512,
             0.845776
           ],
-          "joint_q_stat": 44.3724,
+          "joint_q_stat": 44.4179,
           "joint_q_df": 20,
-          "joint_q_p_value": 0.001341,
+          "joint_q_p_value": 0.001323,
           "peak_lag": 1,
-          "peak_corr": -0.39387,
+          "peak_corr": -0.394247,
           "peak_raw_p": 1e-06,
           "peak_fdr_p": 2.1e-05,
           "peak_fdr_sig": true,
@@ -2096,7 +2096,7 @@
           "max_pos_fdr_p": 0.582139,
           "max_pos_fdr_sig": false,
           "max_neg_lag": 1,
-          "max_neg_corr": -0.39387,
+          "max_neg_corr": -0.394247,
           "max_neg_raw_p": 1e-06,
           "max_neg_fdr_p": 2.1e-05,
           "max_neg_fdr_sig": true,
@@ -2105,7 +2105,7 @@
           "bartlett_breaches": [
             {
               "lag": 1,
-              "corr": -0.39387,
+              "corr": -0.394247,
               "raw_p": 1e-06,
               "fdr_p": 2.1e-05,
               "fdr_sig": true
@@ -2117,8 +2117,8 @@
           "status": "Confirmed (FDR < 5%)",
           "nonsync_close_warning": {
             "detected": true,
-            "k0_corr": -0.089039,
-            "k1_corr": -0.39387,
+            "k0_corr": -0.089068,
+            "k1_corr": -0.394247,
             "message": "k=1 (-0.394) breaches 95% band while k=0 (-0.089) is muted \u2014 likely non-synchronous close cutoff (COMEX GC=F vs. FX fixing timestamp)."
           }
         }
@@ -2610,8 +2610,8 @@
             20
           ],
           "correlations": [
-            -0.012665,
-            -0.098981,
+            -0.021201,
+            -0.110569,
             -0.0092,
             6.7e-05,
             0.037957,
@@ -2658,8 +2658,8 @@
           ],
           "conf_band_95": 0.160033,
           "raw_p_values": [
-            0.877748,
-            0.229754,
+            0.796782,
+            0.179461,
             0.911633,
             0.99936,
             0.64921,
@@ -2681,8 +2681,8 @@
             0.339075
           ],
           "fdr_p_values": [
-            0.957215,
-            0.568717,
+            0.891344,
+            0.471085,
             0.957215,
             0.99936,
             0.860854,
@@ -2699,13 +2699,13 @@
             0.860854,
             0.864225,
             0.283773,
-            0.940863,
+            0.891344,
             0.860854,
             0.712058
           ],
-          "joint_q_stat": 35.5847,
+          "joint_q_stat": 35.9563,
           "joint_q_df": 20,
-          "joint_q_p_value": 0.017202,
+          "joint_q_p_value": 0.015564,
           "peak_lag": 11,
           "peak_corr": 0.176585,
           "peak_raw_p": 0.037573,
@@ -2750,8 +2750,8 @@
           "status": "Jointly Sig. (Q p < 5%)",
           "nonsync_close_warning": {
             "detected": false,
-            "k0_corr": -0.012665,
-            "k1_corr": -0.098981,
+            "k0_corr": -0.021201,
+            "k1_corr": -0.110569,
             "message": ""
           }
         }
@@ -2940,8 +2940,8 @@
             20
           ],
           "correlations": [
-            -0.050889,
-            0.195496,
+            -0.050258,
+            0.196629,
             0.085675,
             -0.028755,
             -0.099147,
@@ -2988,8 +2988,8 @@
           ],
           "conf_band_95": 0.160033,
           "raw_p_values": [
-            0.536279,
-            0.016879,
+            0.541351,
+            0.016241,
             0.300503,
             0.729542,
             0.233796,
@@ -3033,17 +3033,17 @@
             0.701174,
             0.780644
           ],
-          "joint_q_stat": 31.6016,
+          "joint_q_stat": 31.6695,
           "joint_q_df": 20,
-          "joint_q_p_value": 0.047733,
+          "joint_q_p_value": 0.046949,
           "peak_lag": 1,
-          "peak_corr": 0.195496,
-          "peak_raw_p": 0.016879,
+          "peak_corr": 0.196629,
+          "peak_raw_p": 0.016241,
           "peak_fdr_p": 0.201404,
           "peak_fdr_sig": false,
           "max_pos_lag": 1,
-          "max_pos_corr": 0.195496,
-          "max_pos_raw_p": 0.016879,
+          "max_pos_corr": 0.196629,
+          "max_pos_raw_p": 0.016241,
           "max_pos_fdr_p": 0.201404,
           "max_pos_fdr_sig": false,
           "max_neg_lag": 11,
@@ -3056,8 +3056,8 @@
           "bartlett_breaches": [
             {
               "lag": 1,
-              "corr": 0.195496,
-              "raw_p": 0.016879,
+              "corr": 0.196629,
+              "raw_p": 0.016241,
               "fdr_p": 0.201404,
               "fdr_sig": false
             },
@@ -3080,9 +3080,9 @@
           "status": "Jointly Sig. (Q p < 5%)",
           "nonsync_close_warning": {
             "detected": true,
-            "k0_corr": -0.050889,
-            "k1_corr": 0.195496,
-            "message": "k=1 (+0.195) breaches 95% band while k=0 (-0.051) is muted \u2014 likely non-synchronous close cutoff (COMEX GC=F vs. FX fixing timestamp)."
+            "k0_corr": -0.050258,
+            "k1_corr": 0.196629,
+            "message": "k=1 (+0.197) breaches 95% band while k=0 (-0.050) is muted \u2014 likely non-synchronous close cutoff (COMEX GC=F vs. FX fixing timestamp)."
           }
         }
       },
@@ -3284,8 +3284,8 @@
             20
           ],
           "correlations": [
-            -0.086243,
-            -0.383568,
+            -0.086242,
+            -0.383942,
             0.120989,
             -0.092629,
             -0.020017,
@@ -3332,7 +3332,7 @@
           ],
           "conf_band_95": 0.160033,
           "raw_p_values": [
-            0.294007,
+            0.294009,
             1e-06,
             0.142976,
             0.264475,
@@ -3377,11 +3377,11 @@
             0.895788,
             0.860822
           ],
-          "joint_q_stat": 44.3759,
+          "joint_q_stat": 44.4198,
           "joint_q_df": 20,
-          "joint_q_p_value": 0.00134,
+          "joint_q_p_value": 0.001322,
           "peak_lag": 1,
-          "peak_corr": -0.383568,
+          "peak_corr": -0.383942,
           "peak_raw_p": 1e-06,
           "peak_fdr_p": 2.1e-05,
           "peak_fdr_sig": true,
@@ -3391,7 +3391,7 @@
           "max_pos_fdr_p": 0.620334,
           "max_pos_fdr_sig": false,
           "max_neg_lag": 1,
-          "max_neg_corr": -0.383568,
+          "max_neg_corr": -0.383942,
           "max_neg_raw_p": 1e-06,
           "max_neg_fdr_p": 2.1e-05,
           "max_neg_fdr_sig": true,
@@ -3400,7 +3400,7 @@
           "bartlett_breaches": [
             {
               "lag": 1,
-              "corr": -0.383568,
+              "corr": -0.383942,
               "raw_p": 1e-06,
               "fdr_p": 2.1e-05,
               "fdr_sig": true
@@ -3412,8 +3412,8 @@
           "status": "Confirmed (FDR < 5%)",
           "nonsync_close_warning": {
             "detected": true,
-            "k0_corr": -0.086243,
-            "k1_corr": -0.383568,
+            "k0_corr": -0.086242,
+            "k1_corr": -0.383942,
             "message": "k=1 (-0.384) breaches 95% band while k=0 (-0.086) is muted \u2014 likely non-synchronous close cutoff (COMEX GC=F vs. FX fixing timestamp)."
           }
         }
@@ -3898,8 +3898,8 @@
             20
           ],
           "correlations": [
-            0.051762,
-            -0.077077,
+            0.044238,
+            -0.091291,
             -0.03627,
             -0.013083,
             0.03151,
@@ -3946,8 +3946,8 @@
           ],
           "conf_band_95": 0.160033,
           "raw_p_values": [
-            0.529304,
-            0.350144,
+            0.5909,
+            0.268175,
             0.661639,
             0.875029,
             0.705761,
@@ -3969,31 +3969,31 @@
             0.49401
           ],
           "fdr_p_values": [
-            0.793956,
-            0.793956,
+            0.847906,
+            0.765744,
             0.868401,
             0.921683,
             0.871822,
-            0.793956,
+            0.837999,
             0.446006,
             0.915511,
             0.515217,
             0.446006,
-            0.793956,
+            0.765744,
             0.117054,
-            0.793956,
+            0.837999,
             0.446006,
             0.921683,
             0.847906,
             0.921683,
             0.446006,
-            0.793956,
-            0.793956,
-            0.793956
+            0.837999,
+            0.765744,
+            0.837999
           ],
-          "joint_q_stat": 33.0324,
+          "joint_q_stat": 33.3986,
           "joint_q_df": 20,
-          "joint_q_p_value": 0.033466,
+          "joint_q_p_value": 0.030493,
           "peak_lag": 11,
           "peak_corr": 0.233945,
           "peak_raw_p": 0.005574,
@@ -4024,8 +4024,8 @@
           "status": "Jointly Sig. (Q p < 5%)",
           "nonsync_close_warning": {
             "detected": false,
-            "k0_corr": 0.051762,
-            "k1_corr": -0.077077,
+            "k0_corr": 0.044238,
+            "k1_corr": -0.091291,
             "message": ""
           }
         }
@@ -4037,35 +4037,35 @@
       "full": {
         "n_obs": 499,
         "max_lag": 10,
-        "min_p_value": 0.185384,
-        "min_fdr_p_value": 0.737109,
+        "min_p_value": 0.183047,
+        "min_fdr_p_value": 0.735158,
         "best_lag": 2,
-        "f_stat_at_best_lag": 1.6911,
+        "f_stat_at_best_lag": 1.7039,
         "significant_5pct": false,
         "fdr_significant_5pct": false,
         "p_values_by_lag": {
-          "1": 0.374386,
-          "2": 0.185384,
-          "3": 0.30071,
-          "4": 0.464891,
-          "5": 0.552963,
-          "6": 0.693088,
-          "7": 0.646828,
-          "8": 0.622752,
-          "9": 0.644298,
-          "10": 0.737109
+          "1": 0.370962,
+          "2": 0.183047,
+          "3": 0.297984,
+          "4": 0.461617,
+          "5": 0.549866,
+          "6": 0.690329,
+          "7": 0.644177,
+          "8": 0.620346,
+          "9": 0.641999,
+          "10": 0.735158
         },
         "fdr_p_values_by_lag": {
-          "1": 0.737109,
-          "2": 0.737109,
-          "3": 0.737109,
-          "4": 0.737109,
-          "5": 0.737109,
-          "6": 0.737109,
-          "7": 0.737109,
-          "8": 0.737109,
-          "9": 0.737109,
-          "10": 0.737109
+          "1": 0.735158,
+          "2": 0.735158,
+          "3": 0.735158,
+          "4": 0.735158,
+          "5": 0.735158,
+          "6": 0.735158,
+          "7": 0.735158,
+          "8": 0.735158,
+          "9": 0.735158,
+          "10": 0.735158
         }
       },
       "in_sample": {
@@ -4105,35 +4105,35 @@
       "out_of_sample": {
         "n_obs": 150,
         "max_lag": 10,
-        "min_p_value": 0.006845,
-        "min_fdr_p_value": 0.06845,
+        "min_p_value": 0.006597,
+        "min_fdr_p_value": 0.06597,
         "best_lag": 1,
-        "f_stat_at_best_lag": 7.5256,
+        "f_stat_at_best_lag": 7.5957,
         "significant_5pct": true,
         "fdr_significant_5pct": false,
         "p_values_by_lag": {
-          "1": 0.006845,
-          "2": 0.018175,
-          "3": 0.049273,
-          "4": 0.084459,
-          "5": 0.125125,
-          "6": 0.173062,
-          "7": 0.263872,
-          "8": 0.316828,
-          "9": 0.474967,
-          "10": 0.358026
+          "1": 0.006597,
+          "2": 0.017514,
+          "3": 0.047682,
+          "4": 0.082062,
+          "5": 0.122273,
+          "6": 0.169929,
+          "7": 0.259519,
+          "8": 0.311982,
+          "9": 0.469021,
+          "10": 0.353594
         },
         "fdr_p_values_by_lag": {
-          "1": 0.06845,
-          "2": 0.090875,
-          "3": 0.164243,
-          "4": 0.211148,
-          "5": 0.25025,
-          "6": 0.288437,
-          "7": 0.37696,
-          "8": 0.396035,
-          "9": 0.474967,
-          "10": 0.397807
+          "1": 0.06597,
+          "2": 0.08757,
+          "3": 0.15894,
+          "4": 0.205155,
+          "5": 0.244546,
+          "6": 0.283215,
+          "7": 0.370741,
+          "8": 0.389977,
+          "9": 0.469021,
+          "10": 0.392882
         }
       }
     },
@@ -4141,35 +4141,35 @@
       "full": {
         "n_obs": 499,
         "max_lag": 10,
-        "min_p_value": 0.223928,
-        "min_fdr_p_value": 0.850396,
+        "min_p_value": 0.223634,
+        "min_fdr_p_value": 0.850319,
         "best_lag": 1,
-        "f_stat_at_best_lag": 1.4827,
+        "f_stat_at_best_lag": 1.4846,
         "significant_5pct": false,
         "fdr_significant_5pct": false,
         "p_values_by_lag": {
-          "1": 0.223928,
-          "2": 0.322594,
-          "3": 0.472725,
-          "4": 0.622717,
-          "5": 0.758295,
-          "6": 0.850396,
-          "7": 0.76514,
-          "8": 0.845171,
-          "9": 0.397951,
-          "10": 0.440201
+          "1": 0.223634,
+          "2": 0.321874,
+          "3": 0.472653,
+          "4": 0.622243,
+          "5": 0.757979,
+          "6": 0.850319,
+          "7": 0.765109,
+          "8": 0.845051,
+          "9": 0.399914,
+          "10": 0.442414
         },
         "fdr_p_values_by_lag": {
-          "1": 0.850396,
-          "2": 0.850396,
-          "3": 0.850396,
-          "4": 0.850396,
-          "5": 0.850396,
-          "6": 0.850396,
-          "7": 0.850396,
-          "8": 0.850396,
-          "9": 0.850396,
-          "10": 0.850396
+          "1": 0.850319,
+          "2": 0.850319,
+          "3": 0.850319,
+          "4": 0.850319,
+          "5": 0.850319,
+          "6": 0.850319,
+          "7": 0.850319,
+          "8": 0.850319,
+          "9": 0.850319,
+          "10": 0.850319
         }
       },
       "in_sample": {
@@ -4209,35 +4209,35 @@
       "out_of_sample": {
         "n_obs": 150,
         "max_lag": 10,
-        "min_p_value": 0.107307,
-        "min_fdr_p_value": 0.415409,
+        "min_p_value": 0.105794,
+        "min_fdr_p_value": 0.409901,
         "best_lag": 3,
-        "f_stat_at_best_lag": 2.0673,
+        "f_stat_at_best_lag": 2.0786,
         "significant_5pct": false,
         "fdr_significant_5pct": false,
         "p_values_by_lag": {
-          "1": 0.62003,
-          "2": 0.45498,
-          "3": 0.107307,
-          "4": 0.135424,
-          "5": 0.179135,
-          "6": 0.272882,
-          "7": 0.290786,
-          "8": 0.339189,
-          "9": 0.218672,
-          "10": 0.268301
+          "1": 0.621761,
+          "2": 0.454474,
+          "3": 0.105794,
+          "4": 0.133267,
+          "5": 0.175358,
+          "6": 0.26867,
+          "7": 0.286931,
+          "8": 0.335351,
+          "9": 0.217451,
+          "10": 0.267731
         },
         "fdr_p_values_by_lag": {
-          "1": 0.62003,
-          "2": 0.505533,
-          "3": 0.415409,
-          "4": 0.415409,
-          "5": 0.415409,
-          "6": 0.415409,
-          "7": 0.415409,
-          "8": 0.423986,
-          "9": 0.415409,
-          "10": 0.415409
+          "1": 0.621761,
+          "2": 0.504971,
+          "3": 0.409901,
+          "4": 0.409901,
+          "5": 0.409901,
+          "6": 0.409901,
+          "7": 0.409901,
+          "8": 0.419189,
+          "9": 0.409901,
+          "10": 0.409901
         }
       }
     },
@@ -4456,7 +4456,7 @@
         "min_p_value": 0.0,
         "min_fdr_p_value": 0.0,
         "best_lag": 1,
-        "f_stat_at_best_lag": 86.204,
+        "f_stat_at_best_lag": 86.2355,
         "significant_5pct": true,
         "fdr_significant_5pct": true,
         "p_values_by_lag": {
@@ -4524,32 +4524,32 @@
         "min_p_value": 1e-06,
         "min_fdr_p_value": 1e-05,
         "best_lag": 1,
-        "f_stat_at_best_lag": 26.8581,
+        "f_stat_at_best_lag": 26.9192,
         "significant_5pct": true,
         "fdr_significant_5pct": true,
         "p_values_by_lag": {
           "1": 1e-06,
           "2": 5e-06,
           "3": 2.6e-05,
-          "4": 0.000262,
-          "5": 0.000445,
-          "6": 0.00083,
-          "7": 0.002122,
-          "8": 0.002724,
-          "9": 0.006348,
-          "10": 0.012363
+          "4": 0.000258,
+          "5": 0.000441,
+          "6": 0.000821,
+          "7": 0.0021,
+          "8": 0.002708,
+          "9": 0.00631,
+          "10": 0.012202
         },
         "fdr_p_values_by_lag": {
           "1": 1e-05,
           "2": 2.5e-05,
           "3": 8.7e-05,
-          "4": 0.000655,
-          "5": 0.00089,
-          "6": 0.001383,
-          "7": 0.003031,
-          "8": 0.003405,
-          "9": 0.007053,
-          "10": 0.012363
+          "4": 0.000645,
+          "5": 0.000882,
+          "6": 0.001368,
+          "7": 0.003,
+          "8": 0.003385,
+          "9": 0.007011,
+          "10": 0.012202
         }
       }
     }
@@ -8009,8 +8009,8 @@
       0.034035,
       0.034935,
       0.033379,
-      0.034892,
-      0.036185
+      0.035082,
+      0.036362
     ],
     "gold_corr": [
       null,
@@ -8510,8 +8510,8 @@
       0.204124,
       0.208945,
       0.193875,
-      0.201309,
-      0.201312
+      0.202582,
+      0.202475
     ],
     "dxy_beta": [
       null,
@@ -9530,19 +9530,19 @@
     "current_regime": "Managed / Low-Vol",
     "current_high_vol_prob": 0.006314,
     "current_high_vol_prob_display": "0.6%",
-    "latest_60d_gold_beta": 0.036185,
-    "latest_60d_gold_corr": 0.201312,
+    "latest_60d_gold_beta": 0.036362,
+    "latest_60d_gold_corr": 0.202475,
     "latest_60d_dxy_beta": -0.026926,
     "latest_60d_dxy_corr": -0.031087,
     "peak_lag_is": 14,
     "peak_corr_is": -0.13412,
     "peak_lag_oos": 1,
-    "peak_corr_oos": 0.224464,
-    "oos_min_fdr_p": 0.124362,
-    "oos_joint_q_p": 0.076825,
+    "peak_corr_oos": 0.225396,
+    "oos_min_fdr_p": 0.119973,
+    "oos_joint_q_p": 0.075704,
     "oos_status": "Noisy / Insignificant",
     "benchmark_nonsync_warning": true,
-    "last_run_utc": "2026-12-26 12:25 UTC",
-    "desk_summary": "Fixing 2026-12-26: USD/UZS 12,186.46 | Regime: Managed / Low-Vol (P(high-vol)=0.6%) | 60d Gold beta +0.0362 | AR(1) pre-whitened Gold\u2192USD/UZS OOS: pos k=1 (r=+0.224, q=0.124) vs. neg k=11 (r=-0.154, q=0.637) | Joint Q(1\u201320) p=0.077 [Noisy / Insignificant]."
+    "last_run_utc": "2026-12-27 12:39 UTC",
+    "desk_summary": "Fixing 2026-12-26: USD/UZS 12,186.46 | Regime: Managed / Low-Vol (P(high-vol)=0.6%) | 60d Gold beta +0.0364 | AR(1) pre-whitened Gold\u2192USD/UZS OOS: pos k=1 (r=+0.225, q=0.120) vs. neg k=11 (r=-0.154, q=0.637) | Joint Q(1\u201320) p=0.076 [Noisy / Insignificant]."
   }
 }

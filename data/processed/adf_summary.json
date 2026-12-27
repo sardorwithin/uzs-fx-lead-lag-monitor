@@ -71,13 +71,13 @@
   },
   "gold": {
     "level": {
-      "statistic": -1.9108,
-      "p_value": 0.32701,
+      "statistic": -1.9122,
+      "p_value": 0.326356,
       "n_obs": 492,
       "stationary_5pct": false
     },
     "log_return": {
-      "statistic": -17.6524,
+      "statistic": -17.6531,
       "p_value": 0.0,
       "n_obs": 497,
       "stationary_5pct": true
@@ -99,13 +99,13 @@
   },
   "brent": {
     "level": {
-      "statistic": -1.6619,
-      "p_value": 0.450824,
+      "statistic": -1.7008,
+      "p_value": 0.430715,
       "n_obs": 487,
       "stationary_5pct": false
     },
     "log_return": {
-      "statistic": -6.56,
+      "statistic": -6.5351,
       "p_value": 0.0,
       "n_obs": 487,
       "stationary_5pct": true
