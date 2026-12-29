@@ -9542,7 +9542,7 @@
     "oos_joint_q_p": 0.076825,
     "oos_status": "Noisy / Insignificant",
     "benchmark_nonsync_warning": true,
-    "last_run_utc": "2026-12-28 15:33 UTC",
+    "last_run_utc": "2026-12-29 14:33 UTC",
     "desk_summary": "Fixing 2026-12-26: USD/UZS 12,186.46 | Regime: Managed / Low-Vol (P(high-vol)=0.6%) | 60d Gold beta +0.0362 | AR(1) pre-whitened Gold\u2192USD/UZS OOS: pos k=1 (r=+0.224, q=0.124) vs. neg k=11 (r=-0.154, q=0.637) | Joint Q(1\u201320) p=0.077 [Noisy / Insignificant]."
   }
 }
