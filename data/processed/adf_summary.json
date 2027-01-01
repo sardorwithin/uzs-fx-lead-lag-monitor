@@ -1,141 +1,141 @@
 {
   "usd_uzs": {
     "level": {
-      "statistic": -1.5703,
-      "p_value": 0.498473,
-      "n_obs": 498,
+      "statistic": -1.5754,
+      "p_value": 0.495926,
+      "n_obs": 499,
       "stationary_5pct": false
     },
     "log_return": {
-      "statistic": -16.8603,
-      "p_value": 0.0,
-      "n_obs": 498,
-      "stationary_5pct": true
-    }
-  },
-  "eur_uzs": {
-    "level": {
-      "statistic": -1.3645,
-      "p_value": 0.59916,
-      "n_obs": 498,
-      "stationary_5pct": false
-    },
-    "log_return": {
-      "statistic": -14.4412,
-      "p_value": 0.0,
-      "n_obs": 498,
-      "stationary_5pct": true
-    }
-  },
-  "rub_uzs": {
-    "level": {
-      "statistic": -2.5973,
-      "p_value": 0.093554,
-      "n_obs": 498,
-      "stationary_5pct": false
-    },
-    "log_return": {
-      "statistic": -14.37,
-      "p_value": 0.0,
-      "n_obs": 498,
-      "stationary_5pct": true
-    }
-  },
-  "cny_uzs": {
-    "level": {
-      "statistic": -0.645,
-      "p_value": 0.860486,
-      "n_obs": 495,
-      "stationary_5pct": false
-    },
-    "log_return": {
-      "statistic": -11.1968,
-      "p_value": 0.0,
-      "n_obs": 495,
-      "stationary_5pct": true
-    }
-  },
-  "aud_uzs": {
-    "level": {
-      "statistic": -2.0234,
-      "p_value": 0.276396,
-      "n_obs": 495,
-      "stationary_5pct": false
-    },
-    "log_return": {
-      "statistic": -10.2687,
-      "p_value": 0.0,
-      "n_obs": 495,
-      "stationary_5pct": true
-    }
-  },
-  "gold": {
-    "level": {
-      "statistic": -1.8859,
-      "p_value": 0.338738,
-      "n_obs": 494,
-      "stationary_5pct": false
-    },
-    "log_return": {
-      "statistic": -17.6673,
+      "statistic": -16.9382,
       "p_value": 0.0,
       "n_obs": 499,
       "stationary_5pct": true
     }
   },
-  "dxy": {
+  "eur_uzs": {
     "level": {
-      "statistic": -1.6565,
-      "p_value": 0.453634,
-      "n_obs": 501,
+      "statistic": -1.2657,
+      "p_value": 0.64473,
+      "n_obs": 499,
       "stationary_5pct": false
     },
     "log_return": {
-      "statistic": -22.4897,
+      "statistic": -14.5487,
+      "p_value": 0.0,
+      "n_obs": 499,
+      "stationary_5pct": true
+    }
+  },
+  "rub_uzs": {
+    "level": {
+      "statistic": -2.5795,
+      "p_value": 0.097298,
+      "n_obs": 499,
+      "stationary_5pct": false
+    },
+    "log_return": {
+      "statistic": -14.4099,
+      "p_value": 0.0,
+      "n_obs": 499,
+      "stationary_5pct": true
+    }
+  },
+  "cny_uzs": {
+    "level": {
+      "statistic": -0.5717,
+      "p_value": 0.877257,
+      "n_obs": 496,
+      "stationary_5pct": false
+    },
+    "log_return": {
+      "statistic": -11.1879,
+      "p_value": 0.0,
+      "n_obs": 496,
+      "stationary_5pct": true
+    }
+  },
+  "aud_uzs": {
+    "level": {
+      "statistic": -1.9833,
+      "p_value": 0.293939,
+      "n_obs": 496,
+      "stationary_5pct": false
+    },
+    "log_return": {
+      "statistic": -10.3423,
+      "p_value": 0.0,
+      "n_obs": 496,
+      "stationary_5pct": true
+    }
+  },
+  "gold": {
+    "level": {
+      "statistic": -1.8706,
+      "p_value": 0.346026,
+      "n_obs": 495,
+      "stationary_5pct": false
+    },
+    "log_return": {
+      "statistic": -17.666,
       "p_value": 0.0,
       "n_obs": 500,
       "stationary_5pct": true
     }
   },
-  "brent": {
+  "dxy": {
     "level": {
-      "statistic": -1.6814,
-      "p_value": 0.440732,
-      "n_obs": 489,
+      "statistic": -1.6117,
+      "p_value": 0.477058,
+      "n_obs": 502,
       "stationary_5pct": false
     },
     "log_return": {
-      "statistic": -6.5702,
+      "statistic": -22.5091,
       "p_value": 0.0,
-      "n_obs": 489,
+      "n_obs": 501,
+      "stationary_5pct": true
+    }
+  },
+  "brent": {
+    "level": {
+      "statistic": -1.6977,
+      "p_value": 0.432314,
+      "n_obs": 490,
+      "stationary_5pct": false
+    },
+    "log_return": {
+      "statistic": -6.5915,
+      "p_value": 0.0,
+      "n_obs": 490,
       "stationary_5pct": true
     }
   },
   "audusd": {
     "level": {
-      "statistic": -1.6545,
-      "p_value": 0.454692,
-      "n_obs": 497,
+      "statistic": -1.643,
+      "p_value": 0.460716,
+      "n_obs": 498,
       "stationary_5pct": false
     },
     "log_return": {
-      "statistic": -11.356,
+      "statistic": -11.3674,
       "p_value": 0.0,
-      "n_obs": 497,
+      "n_obs": 498,
       "stationary_5pct": true
     }
   },
   "usdaud": {
     "level": {
-      "statistic": -1.6681,
-      "p_value": 0.447627,
-      "n_obs": 498,
+      "statistic": -1.6578,
+      "p_value": 0.452975,
+      "n_obs": 499,
       "stationary_5pct": false
     },
     "log_return": {
-      "statistic": -11.356,
+      "statistic": -11.3674,
       "p_value": 0.0,
-      "n_obs": 497,
+      "n_obs": 498,
       "stationary_5pct": true
     }
   }
